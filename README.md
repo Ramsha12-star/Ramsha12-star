@@ -5,7 +5,7 @@ Bioinformatician working on comparative and evolutionary genomics —
 gene family evolution, viral phylogenetics, and single-cell transcriptomics.
 
 Currently a volunteer bioinformatician in the [Helgason Lab](https://www.gla.ac.uk/schools/cancersciences/),
-School of Cancer Sciences, University of Glasgow.
+School of Cancer Sciences, University of Glasgow(https://www.gla.ac.uk/schools/cancersciences/staff/index.html/staffcontact/person/33dfefe48490).
 Previously at the NIH–CDC Pathogen Genomic Surveillance Centre, Islamabad.
 
 MPhil Bioinformatics, Quaid-i-Azam University · BS Bioinformatics, GC University Faisalabad
